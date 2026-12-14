@@ -1,8 +1,8 @@
 # Forget in Two Places
 
 A tiny deterministic program for the make.fun "Life With AI
-Assistants" one-liner competition. It writes one line (72
-characters, cap 140) to `/output/entry.txt`:
+Assistants" one-liner competition. It writes one line (71
+characters against a cap of 140) to `/output/entry.txt`:
 
 > I outsourced my memory to an AI, and now I forget things in two places.
 
@@ -25,4 +25,4 @@ cat /output/entry.txt
 
 `ENTRY_OUTPUT` overrides the destination for local checks.
 No dependencies and nothing random, so every run writes the
-identical 72 bytes.
+identical 71 bytes.
